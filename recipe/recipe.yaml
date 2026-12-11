@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/prefix-dev/recipe-format/main/schema.json
+schema_version: 1
+
+context:
+  version: "8.0.5"
+
+package:
+  name: cachetools
+  version: ${{ version }}
+
+source:
+  url: https://files.pythonhosted.org/packages/source/c/cachetools/cachetools-${{ version }}.tar.gz
+  sha256: cc2dbc2ee6c37e275b479eb2d3600582ac084a2018c19d2365be32f039264300
+
+build:
+  number: 1
+  noarch: python
+  script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
+
+requirements:
+  host:
+    - python ${{ python_min }}.*
+    - pip
+    - setuptools >=80
+  run:
+    - python >=${{ python_min }}
+
+tests:
+  - python:
+      imports:
+        - cachetools
+      pip_check: true
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
+
+about:
+  homepage: https://github.com/tkem/cachetools/
+  license: MIT
+  license_file: LICENSE
+  summary: Extensible memoizing collections and decorators
+  description: |
+    Extensible memoizing collections and decorators
+  repository: https://github.com/tkem/cachetools/
+  documentation: https://cachetools.readthedocs.io/en/stable/
+
+extra:
+  recipe-maintainers:
+    - rxm7706
+    - maartenbreddels
+    - marcelotrevisani
