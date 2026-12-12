@@ -3,18 +3,17 @@ About cachetools-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/cachetools-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/tkem/cachetools
+Home: https://github.com/tkem/cachetools/
 
 Package license: MIT
 
 Summary: Extensible memoizing collections and decorators
 
-Development: https://github.com/tkem/cachetools
+Development: https://github.com/tkem/cachetools/
 
-Documentation: http://pythonhosted.org/cachetools/
+Documentation: https://cachetools.readthedocs.io/en/stable/
 
-This module provides various memoizing collections and decorators, including variants of the Python 3 Standard Library @lru_cache function decorator.
-
+Extensible memoizing collections and decorators
 
 Current build status
 ====================
